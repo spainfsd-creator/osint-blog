@@ -13,6 +13,9 @@ Una redacción recibe trescientos PDF sobre una obra pública. El buscador encue
 
 ![Analista comparando documentos públicos, capas OCR, anotaciones, procedencia y controles de privacidad](/img/blog/2026-11-29-documentcloud-osint-documentos-fuente.png)
 
+**Descargar el podcast!**: [Descargar el podcast](/podcasts/documentcloud-osint-documentos-fuente.m4a)
+
+
 *Imagen generada mediante inteligencia artificial.*
 
 <!-- truncate -->
