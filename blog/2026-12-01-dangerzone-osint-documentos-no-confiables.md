@@ -13,6 +13,9 @@ Un buzón de filtraciones recibe un documento que parece decisivo: contiene fech
 
 ![Documento no confiable convertido en píxeles dentro de un entorno aislado antes de reconstruirse como PDF](/img/blog/2026-12-01-dangerzone-osint-documentos-no-confiables.png)
 
+**Descargar el podcast!**: [Descargar el podcast](/podcasts/dangerzone-osint-documentos-no-confiables.m4a)
+
+
 *Imagen generada mediante inteligencia artificial.*
 
 <!-- truncate -->
