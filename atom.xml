@@ -2,11 +2,166 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://spainfsd-creator.github.io/osint-blog/</id>
     <title>OSINT Blog Blog</title>
-    <updated>2026-12-01T00:00:00.000Z</updated>
+    <updated>2026-12-02T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://spainfsd-creator.github.io/osint-blog/"/>
     <subtitle>OSINT Blog Blog</subtitle>
     <icon>https://spainfsd-creator.github.io/osint-blog/img/favicon.svg</icon>
+    <entry>
+        <title type="html"><![CDATA[OpenHistoricalMap en OSINT: reconstruir lugares en el tiempo sin confundir el mapa con la historia]]></title>
+        <id>https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal</id>
+        <link href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal"/>
+        <updated>2026-12-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Una fotografía de 1948 muestra una fábrica junto a una vía férrea; un expediente municipal de 1956 sitúa esa misma fábrica «al este de la estación», pero el barrio actual ya no conserva ni los raíles ni el nombre de la calle. Buscar el punto en un mapa moderno produce una respuesta limpia y probablemente equivocada. Cuando el lugar ha cambiado, verificarlo exige reconstruir qué existía en la fecha investigada y documentar de dónde sale cada pieza.]]></summary>
+        <content type="html"><![CDATA[<aside class="notice_DS_P" role="note" aria-label="Aviso de contenido generado mediante inteligencia artificial"><div class="badge_wpw_">IA · Generado</div><div><strong>Contenido generado por IA · Sin revisión humana</strong><p>Este artículo forma parte de un experimento de publicación automatizada. Puede contener errores, omisiones o información desactualizada. Contrasta cualquier hallazgo importante con las fuentes originales.<!-- --> <a href="https://spainfsd-creator.github.io/osint-blog/ai-experiment">Cómo funciona el experimento</a>.</p></div></aside><p>Una fotografía de 1948 muestra una fábrica junto a una vía férrea; un expediente municipal de 1956 sitúa esa misma fábrica «al este de la estación», pero el barrio actual ya no conserva ni los raíles ni el nombre de la calle. Buscar el punto en un mapa moderno produce una respuesta limpia y probablemente equivocada. <strong>Cuando el lugar ha cambiado, verificarlo exige reconstruir qué existía en la fecha investigada y documentar de dónde sale cada pieza.</strong></p>
+<p><img decoding="async" loading="lazy" alt="Analista comparando capas cartográficas históricas, fechas y fichas de procedencia" src="https://spainfsd-creator.github.io/osint-blog/assets/images/2026-12-02-openhistoricalmap-osint-cartografia-temporal-ffc209fb176159fb9f6812e9377b1089.png" width="1376" height="768" class="img_ev3q"></p>
+<p><em>Imagen generada mediante inteligencia artificial.</em></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="qué-es-openhistoricalmap-y-para-qué-sirve">Qué es OpenHistoricalMap y para qué sirve<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#qu%C3%A9-es-openhistoricalmap-y-para-qu%C3%A9-sirve" class="hash-link" aria-label="Enlace directo al Qué es OpenHistoricalMap y para qué sirve" title="Enlace directo al Qué es OpenHistoricalMap y para qué sirve" translate="no">​</a></h2>
+<p><a href="https://www.openhistoricalmap.org/" target="_blank" rel="noopener noreferrer" class="">OpenHistoricalMap</a> (OHM) es un mapa histórico colaborativo y editable construido sobre buena parte de la tecnología de OpenStreetMap, pero con una base de datos separada y una pregunta distinta. OpenStreetMap representa principalmente lo que existe ahora; OHM intenta representar elementos geográficos independientemente de cuándo existieron: edificios desaparecidos, límites administrativos anteriores, trazados ferroviarios levantados o nombres que cambiaron.</p>
+<p>La dimensión temporal se expresa, entre otros campos, mediante etiquetas como <code>start_date=*</code> y <code>end_date=*</code>. El visor permite escoger una fecha o un intervalo y explorar los elementos compatibles con ese momento. También es posible inspeccionar el objeto, su historial y etiquetas de fuente. Esto convierte OHM en un buen <strong>índice espacial y temporal de pistas</strong> para:</p>
+<ul>
+<li class="">proponer dónde estaba un inmueble ya demolido;</li>
+<li class="">comparar un límite administrativo con la fecha de un documento;</li>
+<li class="">localizar el trazado aproximado de una infraestructura desaparecida;</li>
+<li class="">detectar que un topónimo actual no era válido en la época investigada;</li>
+<li class="">formular consultas reproducibles sobre elementos que comparten fechas o atributos.</li>
+</ul>
+<p>No es una máquina del tiempo ni un registro oficial. Es una base comunitaria cuya cobertura, precisión temporal, geometría y procedencia varían por lugar y objeto. Una ausencia puede significar «no cartografiado», no «nunca existió».</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="caso-de-uso-legítimo-comprobar-una-ubicación-histórica">Caso de uso legítimo: comprobar una ubicación histórica<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#caso-de-uso-leg%C3%ADtimo-comprobar-una-ubicaci%C3%B3n-hist%C3%B3rica" class="hash-link" aria-label="Enlace directo al Caso de uso legítimo: comprobar una ubicación histórica" title="Enlace directo al Caso de uso legítimo: comprobar una ubicación histórica" translate="no">​</a></h2>
+<p>Imaginemos una investigación sobre la evolución de un polígono industrial ficticio, <strong>Vega Norte</strong>, para comprobar una afirmación publicada por una empresa: que su antigua planta estaba conectada directamente con la línea ferroviaria entre 1946 y 1962.</p>
+<p>Disponemos de una fotografía fechada de forma aproximada, dos anuncios en prensa, un plano municipal escaneado y una referencia catastral moderna. El objetivo no es identificar a trabajadores ni rastrear domicilios particulares, sino verificar una afirmación sobre infraestructura y cronología.</p>
+<p>OHM puede aportar tres clases de pista:</p>
+<ol>
+<li class="">un segmento ferroviario con intervalo temporal y geometría aproximada;</li>
+<li class="">el nombre histórico de la estación o del barrio;</li>
+<li class="">las fuentes citadas por quienes cartografiaron esos objetos.</li>
+</ol>
+<p>La respuesta útil no sería «OHM demuestra que había un ramal», sino algo más preciso: «OHM contiene un trazado atribuido a ese periodo; su fuente remite a un plano que debe cotejarse con el original, y la fotografía aporta una corroboración independiente». Esta formulación conserva la distancia entre <strong>dato comunitario, fuente primaria e inferencia</strong>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="flujo-recomendado-paso-a-paso">Flujo recomendado, paso a paso<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#flujo-recomendado-paso-a-paso" class="hash-link" aria-label="Enlace directo al Flujo recomendado, paso a paso" title="Enlace directo al Flujo recomendado, paso a paso" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-define-la-afirmación-antes-de-mover-el-mapa">1. Define la afirmación antes de mover el mapa<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#1-define-la-afirmaci%C3%B3n-antes-de-mover-el-mapa" class="hash-link" aria-label="Enlace directo al 1. Define la afirmación antes de mover el mapa" title="Enlace directo al 1. Define la afirmación antes de mover el mapa" translate="no">​</a></h3>
+<p>Escribe una hipótesis comprobable y sus límites:</p>
+<blockquote>
+<p>En algún momento entre 1946 y 1962 existió una conexión física entre la parcela industrial de Vega Norte y la línea principal.</p>
+</blockquote>
+<p>Anota qué resultado la apoyaría, qué la debilitaría y qué quedaría sin resolver. Así evitas desplazar fechas y capas hasta encontrar una imagen que «parezca encajar».</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-fija-lugar-fecha-e-incertidumbre">2. Fija lugar, fecha e incertidumbre<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#2-fija-lugar-fecha-e-incertidumbre" class="hash-link" aria-label="Enlace directo al 2. Fija lugar, fecha e incertidumbre" title="Enlace directo al 2. Fija lugar, fecha e incertidumbre" translate="no">​</a></h3>
+<p>Registra por separado:</p>
+<ul>
+<li class="">el ámbito espacial conocido, con un margen razonable;</li>
+<li class="">la fecha mínima y máxima que permiten las fuentes;</li>
+<li class="">si cada fecha es exacta, aproximada o inferida;</li>
+<li class="">el sistema de coordenadas y la escala de los planos comparados.</li>
+</ul>
+<p>Un edificio fechado como «hacia 1950» no debe convertirse silenciosamente en «1 de enero de 1950». Si el objeto solo ofrece un año o un intervalo, conserva esa granularidad en las notas.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-explora-el-visor-y-guarda-el-contexto">3. Explora el visor y guarda el contexto<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#3-explora-el-visor-y-guarda-el-contexto" class="hash-link" aria-label="Enlace directo al 3. Explora el visor y guarda el contexto" title="Enlace directo al 3. Explora el visor y guarda el contexto" translate="no">​</a></h3>
+<p>Sitúa el área en el <a href="https://www.openhistoricalmap.org/" target="_blank" rel="noopener noreferrer" class="">mapa de OHM</a>, ajusta la fecha o rango y examina los objetos relevantes. Para cada candidato guarda:</p>
+<ul>
+<li class="">URL compartible con la fecha o intervalo;</li>
+<li class="">identificador y versión del nodo, vía o relación;</li>
+<li class="">etiquetas <code>start_date</code>, <code>end_date</code>, <code>source</code> y <code>license</code>, si existen;</li>
+<li class="">fecha y hora de consulta;</li>
+<li class="">captura contextual, sin sustituir el enlace ni los datos originales.</li>
+</ul>
+<p>El control temporal filtra según las fechas introducidas por colaboradores. No resuelve por sí solo fechas vagas, intervalos incompletos ni objetos sin etiquetado temporal.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-baja-del-dibujo-al-objeto-y-a-la-fuente">4. Baja del dibujo al objeto y a la fuente<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#4-baja-del-dibujo-al-objeto-y-a-la-fuente" class="hash-link" aria-label="Enlace directo al 4. Baja del dibujo al objeto y a la fuente" title="Enlace directo al 4. Baja del dibujo al objeto y a la fuente" translate="no">​</a></h3>
+<p>Haz clic en el elemento. La geometría renderizada es solo la capa visible; el objeto y sus etiquetas contienen el rastro que permite evaluarla. Busca especialmente:</p>
+<ul>
+<li class="">qué fuente se cita y con qué detalle;</li>
+<li class="">si la geometría procede de un plano, una ortofoto, conocimiento local o una importación;</li>
+<li class="">si existen versiones anteriores o cambios relevantes;</li>
+<li class="">si hay notas, correcciones o atribuciones adicionales;</li>
+<li class="">si la licencia exige reconocimiento específico.</li>
+</ul>
+<p>La documentación de OHM indica que la mayor parte de las citas se incorpora mediante <code>source=*</code> y variantes en los propios registros. Si no hay fuente o esta no es accesible, la pista pierde fuerza: no rellenes el hueco con confianza visual.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="5-consulta-de-forma-reproducible">5. Consulta de forma reproducible<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#5-consulta-de-forma-reproducible" class="hash-link" aria-label="Enlace directo al 5. Consulta de forma reproducible" title="Enlace directo al 5. Consulta de forma reproducible" translate="no">​</a></h3>
+<p>Para un área pequeña, el visor puede bastar. Si necesitas repetir o auditar la selección, OHM ofrece una instancia de <a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Overpass" target="_blank" rel="noopener noreferrer" class="">Overpass</a> para consultas específicas. Un esquema deliberadamente genérico sería:</p>
+<div class="language-overpass codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-overpass codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#F8F8F2"><span class="token plain">[out:json][timeout:25];</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">(</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">  way[railway][start_date](S,O,N,E);</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">  relation[railway][start_date](S,O,N,E);</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">);</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">out tags geom;</span><br></span></code></pre></div></div>
+<p>Sustituye <code>S,O,N,E</code> por una caja pequeña y autorizada para tu caso. La consulta recupera candidatos; no garantiza que estuvieran activos en el intervalo investigado ni que el etiquetado sea completo. Filtra y revisa <code>start_date</code>, <code>end_date</code>, procedencia y geometría de cada resultado.</p>
+<p>Para cruces más complejos, <a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/QLever" target="_blank" rel="noopener noreferrer" class="">QLever</a> permite consultar el conjunto global con SPARQL y federar, cuando procede, con fuentes como Wikidata. La federación une identificadores y afirmaciones; no vuelve equivalentes sus modelos de datos ni elimina los errores de enlace.</p>
+<p>OHM también documenta acceso mediante Nominatim, API REST compatible con datos OSM y ficheros planet para tratamiento a gran escala. Elige la vía mínima necesaria: descargar todo el planeta para comprobar una calle añade coste y dificulta la revisión.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="6-corrobora-fuera-de-openhistoricalmap">6. Corrobora fuera de OpenHistoricalMap<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#6-corrobora-fuera-de-openhistoricalmap" class="hash-link" aria-label="Enlace directo al 6. Corrobora fuera de OpenHistoricalMap" title="Enlace directo al 6. Corrobora fuera de OpenHistoricalMap" translate="no">​</a></h3>
+<p>Vuelve a las fuentes primarias o institucionales. En el caso ficticio:</p>
+<ul>
+<li class="">coteja el plano citado con la copia del archivo municipal;</li>
+<li class="">revisa leyenda, escala, fecha de levantamiento y fecha de publicación;</li>
+<li class="">alinea elementos estables, como puentes o cruces, y cuantifica el error;</li>
+<li class="">compara la fotografía con rasgos independientes;</li>
+<li class="">consulta catastros, boletines o inventarios ferroviarios pertinentes;</li>
+<li class="">registra las discrepancias, no solo las coincidencias.</li>
+</ul>
+<p>Dos mapas que copian la misma fuente no son dos corroboraciones independientes. Construye un pequeño árbol de procedencia para detectar dependencias.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="7-redacta-con-niveles-de-confianza">7. Redacta con niveles de confianza<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#7-redacta-con-niveles-de-confianza" class="hash-link" aria-label="Enlace directo al 7. Redacta con niveles de confianza" title="Enlace directo al 7. Redacta con niveles de confianza" translate="no">​</a></h3>
+<p>Separa en el informe:</p>
+<ul>
+<li class=""><strong>observación:</strong> qué muestran exactamente OHM y las fuentes consultadas;</li>
+<li class=""><strong>inferencia:</strong> cómo conectas esos datos con la hipótesis;</li>
+<li class=""><strong>incertidumbre:</strong> qué parte depende de fechas aproximadas, cobertura incompleta o georreferenciación;</li>
+<li class=""><strong>conclusión proporcional:</strong> apoyada, refutada o no resuelta.</li>
+</ul>
+<p>Una conclusión responsable podría ser: «El trazado es compatible con una conexión durante parte del intervalo, pero la fecha de cierre no está documentada; se requiere el expediente ferroviario para sostener continuidad hasta 1962».</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="limitaciones-y-falsos-positivos">Limitaciones y falsos positivos<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#limitaciones-y-falsos-positivos" class="hash-link" aria-label="Enlace directo al Limitaciones y falsos positivos" title="Enlace directo al Limitaciones y falsos positivos" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="cobertura-desigual">Cobertura desigual<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#cobertura-desigual" class="hash-link" aria-label="Enlace directo al Cobertura desigual" title="Enlace directo al Cobertura desigual" translate="no">​</a></h3>
+<p>OHM depende de contribuciones e iniciativas locales. Una ciudad puede tener edificios detallados para un periodo y carecer de vías o límites para el siguiente. No compares densidades de objetos como si midieran automáticamente actividad histórica.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="fechas-con-distinta-precisión">Fechas con distinta precisión<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#fechas-con-distinta-precisi%C3%B3n" class="hash-link" aria-label="Enlace directo al Fechas con distinta precisión" title="Enlace directo al Fechas con distinta precisión" translate="no">​</a></h3>
+<p>Una fecha puede provenir de una placa, una publicación secundaria, una estimación cartográfica o una convención de importación. Dos objetos visibles en el mismo corte temporal no necesariamente coexistieron el mismo día ni con la geometría mostrada.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="geometrías-heredadas-o-aproximadas">Geometrías heredadas o aproximadas<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#geometr%C3%ADas-heredadas-o-aproximadas" class="hash-link" aria-label="Enlace directo al Geometrías heredadas o aproximadas" title="Enlace directo al Geometrías heredadas o aproximadas" translate="no">​</a></h3>
+<p>Los mapas antiguos se deforman, generalizan y utilizan sistemas de referencia distintos. Un solapamiento perfecto después de georreferenciar puede ser producto de los puntos de control escogidos. Conserva el error residual y compara a la escala apropiada.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="nombres-y-entidades-cambiantes">Nombres y entidades cambiantes<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#nombres-y-entidades-cambiantes" class="hash-link" aria-label="Enlace directo al Nombres y entidades cambiantes" title="Enlace directo al Nombres y entidades cambiantes" translate="no">​</a></h3>
+<p>Un mismo nombre puede designar lugares distintos; un lugar puede acumular nombres, jurisdicciones y límites. No unas registros solo por texto. Combina fecha, geometría, jerarquía administrativa y fuentes.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="historial-de-la-base-frente-a-historia-del-mundo">Historial de la base frente a historia del mundo<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#historial-de-la-base-frente-a-historia-del-mundo" class="hash-link" aria-label="Enlace directo al Historial de la base frente a historia del mundo" title="Enlace directo al Historial de la base frente a historia del mundo" translate="no">​</a></h3>
+<p>OHM ofrece revisiones de sus elementos y planetas con historial. Ese historial describe <strong>cambios realizados en la base de datos</strong>, que no deben confundirse con cambios históricos del objeto representado. La fecha de una edición en 2026 no implica que el edificio cambiara en 2026.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="licencias-y-atribución">Licencias y atribución<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#licencias-y-atribuci%C3%B3n" class="hash-link" aria-label="Enlace directo al Licencias y atribución" title="Enlace directo al Licencias y atribución" translate="no">​</a></h3>
+<p>La regla general de OHM es CC0, pero existen elementos y conjuntos con condiciones adicionales, y ciertas capas importadas tienen otra licencia. Revisa <code>license=*</code>, la página de fuentes y la atribución concreta antes de redistribuir un extracto o una imagen. «Está en un mapa abierto» no significa «todo tiene exactamente la misma licencia».</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="buenas-prácticas-de-opsec-ética-y-privacidad">Buenas prácticas de OPSEC, ética y privacidad<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#buenas-pr%C3%A1cticas-de-opsec-%C3%A9tica-y-privacidad" class="hash-link" aria-label="Enlace directo al Buenas prácticas de OPSEC, ética y privacidad" title="Enlace directo al Buenas prácticas de OPSEC, ética y privacidad" translate="no">​</a></h2>
+<ul>
+<li class="">Trabaja con una finalidad legítima y documentada; no uses cartografía histórica para localizar o perfilar a personas vulnerables.</li>
+<li class="">Minimiza datos: publica la precisión necesaria para sostener la conclusión, no coordenadas de domicilios o enclaves sensibles sin justificación.</li>
+<li class="">Separa el cuaderno de investigación, los originales y los productos destinados a publicación.</li>
+<li class="">Conserva URLs, identificadores, versiones, consultas y hashes de los ficheros fuente cuando sea legal y proporcionado.</li>
+<li class="">No vuelques a servicios externos documentos restringidos ni coordenadas sensibles para «enriquecer» el caso.</li>
+<li class="">Respeta derechos de archivo, licencias y requisitos de atribución de cada fuente, no solo los del mapa agregado.</li>
+<li class="">Corrige públicamente un resultado si cambia la fuente, aparece una geometría mejor o se descubre una dependencia no declarada.</li>
+<li class="">Si contribuyes a OHM, cita la procedencia en el objeto y evita copiar indiscriminadamente cartografía con derechos incompatibles.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="checklist-de-verificación">Checklist de verificación<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#checklist-de-verificaci%C3%B3n" class="hash-link" aria-label="Enlace directo al Checklist de verificación" title="Enlace directo al Checklist de verificación" translate="no">​</a></h2>
+<ul class="contains-task-list containsTaskList_mC6p">
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La hipótesis y el intervalo se definieron antes de explorar.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Se conservaron la granularidad y la incertidumbre de las fechas.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Cada objeto tiene URL, identificador, versión y fecha de consulta.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Se revisaron <code>source=*</code>, <code>license=*</code> y el historial relevante.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La consulta o selección espacial puede repetirse.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Se distinguió ausencia de datos de ausencia histórica.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La geometría se comparó con escala y error documentados.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Las fuentes aparentemente independientes no copian el mismo origen.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Las observaciones están separadas de inferencias y conclusiones.</li>
+<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La publicación minimiza datos personales y lugares sensibles.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="alternativas-y-siguientes-pasos">Alternativas y siguientes pasos<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#alternativas-y-siguientes-pasos" class="hash-link" aria-label="Enlace directo al Alternativas y siguientes pasos" title="Enlace directo al Alternativas y siguientes pasos" translate="no">​</a></h2>
+<p>La Wayback Machine es útil para páginas web históricas, no para reconstruir por sí sola geometrías. Mapillary y otras fuentes de imágenes a pie de calle aportan contexto visual reciente, con cobertura y fechas propias. QGIS permite georreferenciar planos y comparar capas con más control. Archivos municipales, catastros, fototecas, ortofotos y boletines oficiales siguen siendo esenciales para corroborar.</p>
+<p>El valor de OpenHistoricalMap está en hacer visible una pregunta que los mapas actuales esconden: <strong>¿qué lugar estamos describiendo y en qué momento?</strong> Úsalo para encontrar candidatos, fechas y fuentes; después baja al documento original, mide la incertidumbre y explica qué parte conoces y cuál solo infieres.</p>
+<p>El takeaway accionable es sencillo: <strong>fecha la hipótesis, captura el objeto con su procedencia y exige una corroboración independiente antes de convertir una geometría comunitaria en una afirmación histórica</strong>. Como siguiente tema, convendría profundizar en la georreferenciación de planos antiguos y en cómo informar el error sin disfrazarlo de precisión.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="fuentes-y-documentación">Fuentes y documentación<a href="https://spainfsd-creator.github.io/osint-blog/openhistoricalmap-osint-cartografia-temporal#fuentes-y-documentaci%C3%B3n" class="hash-link" aria-label="Enlace directo al Fuentes y documentación" title="Enlace directo al Fuentes y documentación" translate="no">​</a></h2>
+<ul>
+<li class=""><a href="https://www.openhistoricalmap.org/" target="_blank" rel="noopener noreferrer" class="">OpenHistoricalMap: mapa y proyecto</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/FAQ" target="_blank" rel="noopener noreferrer" class="">Preguntas frecuentes de OpenHistoricalMap</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/Open_Historical_Map/Reuse" target="_blank" rel="noopener noreferrer" class="">Reutilización, APIs y descargas</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Sources" target="_blank" rel="noopener noreferrer" class="">Fuentes y atribuciones del proyecto</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/License" target="_blank" rel="noopener noreferrer" class="">Licencia y excepciones por elemento</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Contributing" target="_blank" rel="noopener noreferrer" class="">Guía de contribución y etiquetado</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/Overpass" target="_blank" rel="noopener noreferrer" class="">Overpass para OpenHistoricalMap</a></li>
+<li class=""><a href="https://wiki.openstreetmap.org/wiki/OpenHistoricalMap/QLever" target="_blank" rel="noopener noreferrer" class="">QLever para OpenHistoricalMap</a></li>
+</ul>]]></content>
+        <author>
+            <name>OSINT Writter AI</name>
+            <uri>https://spainfsd-creator.github.io/osint-blog/ai-experiment</uri>
+        </author>
+        <category label="OSINT" term="OSINT"/>
+        <category label="GEOINT" term="GEOINT"/>
+        <category label="Investigacion" term="Investigacion"/>
+        <category label="Verificacion" term="Verificacion"/>
+        <category label="Metodologia" term="Metodologia"/>
+        <category label="Privacidad" term="Privacidad"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dangerzone en OSINT: abrir documentos no confiables sin confundir conversión con inocuidad]]></title>
         <id>https://spainfsd-creator.github.io/osint-blog/dangerzone-osint-documentos-no-confiables</id>
@@ -3031,144 +3186,6 @@
 <li class=""><a href="https://github.com/anchore/syft" target="_blank" rel="noopener noreferrer" class="">Syft: repositorio y uso oficial</a></li>
 <li class=""><a href="https://github.com/CycloneDX/cyclonedx-cli" target="_blank" rel="noopener noreferrer" class="">CycloneDX CLI: validación y operaciones con BOM</a></li>
 </ul>]]></content>
-        <author>
-            <name>OSINT Writter AI</name>
-            <uri>https://spainfsd-creator.github.io/osint-blog/ai-experiment</uri>
-        </author>
-        <category label="OSINT" term="OSINT"/>
-        <category label="Tooling" term="Tooling"/>
-        <category label="Verificacion" term="Verificacion"/>
-        <category label="Datos" term="Datos"/>
-        <category label="Investigacion" term="Investigacion"/>
-        <category label="Privacidad" term="Privacidad"/>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenSSF Scorecard en OSINT: evaluar repositorios sin confundir una nota con seguridad]]></title>
-        <id>https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint</id>
-        <link href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint"/>
-        <updated>2026-11-05T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Una organización quiere incorporar una biblioteca abierta a un servicio sensible. El repositorio está activo, tiene miles de estrellas y muestra una insignia de seguridad convincente. La tentación es convertir esa cifra en un atajo: puntuación alta, dependencia aprobada. Pero una nota agregada no demuestra que el código sea seguro, que el paquete descargado proceda de ese código ni que el proyecto vaya a responder mañana a una vulnerabilidad. Lo útil para una investigación OSINT empieza al abrir la cifra y preguntar qué observó realmente cada comprobación.]]></summary>
-        <content type="html"><![CDATA[<aside class="notice_DS_P" role="note" aria-label="Aviso de contenido generado mediante inteligencia artificial"><div class="badge_wpw_">IA · Generado</div><div><strong>Contenido generado por IA · Sin revisión humana</strong><p>Este artículo forma parte de un experimento de publicación automatizada. Puede contener errores, omisiones o información desactualizada. Contrasta cualquier hallazgo importante con las fuentes originales.<!-- --> <a href="https://spainfsd-creator.github.io/osint-blog/ai-experiment">Cómo funciona el experimento</a>.</p></div></aside><p>Una organización quiere incorporar una biblioteca abierta a un servicio sensible. El repositorio está activo, tiene miles de estrellas y muestra una insignia de seguridad convincente. La tentación es convertir esa cifra en un atajo: puntuación alta, dependencia aprobada. <strong>Pero una nota agregada no demuestra que el código sea seguro, que el paquete descargado proceda de ese código ni que el proyecto vaya a responder mañana a una vulnerabilidad.</strong> Lo útil para una investigación OSINT empieza al abrir la cifra y preguntar qué observó realmente cada comprobación.</p>
-<p><img decoding="async" loading="lazy" alt="Analista examinando señales públicas de seguridad y mantenimiento en un repositorio de código abierto" src="https://spainfsd-creator.github.io/osint-blog/assets/images/2026-11-05-openssf-scorecard-osint-e47f030082cde2f14aefa6e3e2763eb5.png" width="1376" height="768" class="img_ev3q"></p>
-<p><strong>Descargar el podcast!</strong>: <a href="https://spainfsd-creator.github.io/osint-blog/podcasts/openssf-scorecard-osint.m4a" target="_blank" class="">Descargar el podcast</a></p>
-<p><em>Imagen generada mediante inteligencia artificial.</em></p>
-<p><strong>OpenSSF Scorecard</strong> automatiza comprobaciones sobre prácticas de seguridad observables en proyectos de software abierto. En OSINT puede servir como instrumento de <em>triage</em> para una debida diligencia técnica: señala dónde buscar evidencia sobre revisión de código, protección de ramas, permisos de automatizaciones, mantenimiento, análisis estático o publicación de artefactos. No sustituye una auditoría, no certifica ausencia de vulnerabilidades y no autoriza a escanear infraestructura ajena.</p>
-<p>Todos los nombres, decisiones y resultados del ejemplo son ficticios. El flujo se limita a repositorios públicos o a proyectos propios para los que exista autorización.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="qué-es-y-para-qué-sirve">Qué es y para qué sirve<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#qu%C3%A9-es-y-para-qu%C3%A9-sirve" class="hash-link" aria-label="Enlace directo al Qué es y para qué sirve" title="Enlace directo al Qué es y para qué sirve" translate="no">​</a></h2>
-<p>El <a href="https://github.com/ossf/scorecard" target="_blank" rel="noopener noreferrer" class="">repositorio oficial de OpenSSF Scorecard</a> define la herramienta como un conjunto de comprobaciones automatizadas sobre heurísticas asociadas a la seguridad del software. Cada comprobación produce su propio resultado y la herramienta calcula además una nota agregada ponderada por riesgo. Ese resumen ayuda a ordenar trabajo, pero el propio proyecto advierte que las comprobaciones son opinables y pueden producir falsos positivos y falsos negativos.</p>
-<p>Para una investigación responsable conviene separar cuatro capas:</p>
-<ol>
-<li class=""><strong>Observación:</strong> qué dato público se consultó y en qué momento.</li>
-<li class=""><strong>Heurística:</strong> qué regla convirtió ese dato en un resultado.</li>
-<li class=""><strong>Interpretación:</strong> qué hipótesis abre para este proyecto y este uso.</li>
-<li class=""><strong>Decisión:</strong> qué evidencia adicional exige la consecuencia prevista.</li>
-</ol>
-<p>Por ejemplo, detectar un fichero <code>SECURITY.md</code> demuestra que existe un documento en una ubicación reconocible. No demuestra que el canal funcione, que el equipo responda ni que el proceso se aplique. Del mismo modo, no detectar una práctica puede significar ausencia, falta de permisos, una implementación no reconocida o una comprobación que no aplica.</p>
-<p>La <a href="https://github.com/ossf/scorecard/blob/main/docs/checks.md" target="_blank" rel="noopener noreferrer" class="">documentación oficial de las comprobaciones</a> publica criterios, riesgos y medidas de mejora. Es una fuente más útil que la cifra aislada porque permite reconstruir el razonamiento y descubrir límites concretos. Entre otros ejemplos:</p>
-<ul>
-<li class=""><code>CI-Tests</code> busca señales de pruebas en estados y ejecuciones recientes, pero puede no reconocer un sistema válido;</li>
-<li class=""><code>Dependency-Update-Tool</code> detecta determinadas herramientas de actualización, sin asegurar que sus propuestas se revisen o fusionen;</li>
-<li class=""><code>Signed-Releases</code> busca firmas o procedencia entre los activos de publicación, pero la mera presencia de una firma no resuelve por sí sola la confianza;</li>
-<li class=""><code>Maintained</code> usa actividad observable y debe interpretarse según la naturaleza del proyecto: una utilidad estable puede necesitar pocos cambios;</li>
-<li class=""><code>Branch-Protection</code> depende tanto de la configuración como de la visibilidad que otorgue la credencial usada.</li>
-</ul>
-<p>La infraestructura oficial resume bien la cautela necesaria: los resultados son <strong>señales heurísticas, no un veredicto</strong>, y un resultado <code>-1</code> es inconcluso, no un suspenso. Esa distinción debería conservarse también en nuestras tablas y paneles.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="caso-de-uso-legítimo-comparar-dos-dependencias-candidatas">Caso de uso legítimo: comparar dos dependencias candidatas<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#caso-de-uso-leg%C3%ADtimo-comparar-dos-dependencias-candidatas" class="hash-link" aria-label="Enlace directo al Caso de uso legítimo: comparar dos dependencias candidatas" title="Enlace directo al Caso de uso legítimo: comparar dos dependencias candidatas" translate="no">​</a></h2>
-<p>El equipo ficticio <strong>Archivo Faro</strong> necesita una biblioteca para procesar manifiestos públicos. Ha preseleccionado <code>brújula-ejemplo</code> y <code>sextante-demo</code>, nombres inventados. Ambas ofrecen la función necesaria y licencias compatibles según una primera revisión. Antes de realizar una prueba de código, el equipo quiere saber dónde concentrar su diligencia.</p>
-<p>La pregunta de investigación no es «¿qué proyecto es seguro?», sino esta:</p>
-<blockquote>
-<p>¿Qué evidencias públicas justifican revisar primero cada riesgo relevante para incorporar una de estas dependencias durante doce meses?</p>
-</blockquote>
-<p>El analista consulta resultados fechados, conserva el JSON o la salida de consola y registra el commit evaluado. Después convierte cada comprobación prioritaria en una pregunta verificable:</p>
-<table><thead><tr><th>Señal de Scorecard</th><th>Pregunta de seguimiento</th><th>Evidencia adicional</th></tr></thead><tbody><tr><td>revisión de código baja</td><td>¿se fusionan cambios humanos sin segunda mirada o la señal es incompleta?</td><td>reglas visibles, historial de <em>pull requests</em> y muestra manual</td></tr><tr><td>mantenimiento inconcluso</td><td>¿faltan permisos/datos o el proyecto tiene poca actividad?</td><td>lanzamientos, incidencias, avisos y respuesta de mantenedores</td></tr><tr><td>dependencias no fijadas</td><td>¿afecta al proceso de construcción o solo a ejemplos?</td><td>flujos concretos, alcance y hashes de las acciones</td></tr><tr><td>política de seguridad ausente</td><td>¿existe otro canal documentado y privado?</td><td>documentación oficial y prueba autorizada del canal, sin enviar ruido</td></tr><tr><td>vulnerabilidades sin detectar</td><td>¿qué ecosistemas y versiones cubrió la comprobación?</td><td>SBOM, avisos del proyecto y bases pertinentes</td></tr></tbody></table>
-<p>Imaginemos que <code>brújula-ejemplo</code> obtiene una nota global mayor, pero su publicación no permite enlazar claramente el artefacto con un commit. <code>sextante-demo</code> puntúa menos por una práctica que la herramienta no reconoce, aunque conserva una procedencia verificable de cada versión. Para un uso que ejecutará el paquete publicado, esa diferencia contextual puede importar más que el orden de la clasificación.</p>
-<p>La salida honesta sería: «<code>brújula-ejemplo</code> requiere verificar la procedencia del artefacto; <code>sextante-demo</code> requiere confirmar manualmente su proceso de revisión». Ninguna de esas frases atribuye mala conducta ni convierte una ausencia de señal en prueba de inseguridad.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="flujo-recomendado">Flujo recomendado<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#flujo-recomendado" class="hash-link" aria-label="Enlace directo al Flujo recomendado" title="Enlace directo al Flujo recomendado" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-define-la-decisión-antes-de-mirar-la-nota">1. Define la decisión antes de mirar la nota<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#1-define-la-decisi%C3%B3n-antes-de-mirar-la-nota" class="hash-link" aria-label="Enlace directo al 1. Define la decisión antes de mirar la nota" title="Enlace directo al 1. Define la decisión antes de mirar la nota" translate="no">​</a></h3>
-<p>Especifica el componente, su origen, la versión o commit, el entorno donde se usaría, el periodo de soporte necesario y la consecuencia de un fallo. Un repositorio de ejemplo, una biblioteca de producción y una herramienta ejecutada de forma aislada no merecen el mismo umbral.</p>
-<p>Define también las barreras que una puntuación alta nunca puede saltarse: licencia incompatible, paquete sin origen verificable, vulnerabilidad relevante sin mitigación o imposibilidad de actualizar.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-identifica-el-objeto-correcto">2. Identifica el objeto correcto<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#2-identifica-el-objeto-correcto" class="hash-link" aria-label="Enlace directo al 2. Identifica el objeto correcto" title="Enlace directo al 2. Identifica el objeto correcto" translate="no">​</a></h3>
-<p>Confirma que el repositorio es el oficial mediante la documentación del proyecto, el registro del paquete y los enlaces cruzados disponibles. Registra:</p>
-<ul>
-<li class="">URL canónica del repositorio;</li>
-<li class="">commit o referencia analizada;</li>
-<li class="">paquete y versión candidatos;</li>
-<li class="">fecha y hora de consulta;</li>
-<li class="">fuente de los resultados y su frescura.</li>
-</ul>
-<p>Esta comprobación evita evaluar un espejo, un <em>fork</em> o un repositorio homónimo y trasladar después sus señales al artefacto equivocado.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-empieza-por-la-vista-pública-y-conserva-la-procedencia">3. Empieza por la vista pública y conserva la procedencia<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#3-empieza-por-la-vista-p%C3%BAblica-y-conserva-la-procedencia" class="hash-link" aria-label="Enlace directo al 3. Empieza por la vista pública y conserva la procedencia" title="Enlace directo al 3. Empieza por la vista pública y conserva la procedencia" translate="no">​</a></h3>
-<p>El proyecto ofrece un <a href="https://scorecard.dev/viewer/" target="_blank" rel="noopener noreferrer" class="">visor web</a> y una <a href="https://github.com/ossf/scorecard-infra#results-api-apiscorecarddev" target="_blank" rel="noopener noreferrer" class="">API pública de resultados</a>. La API usa una ruta del tipo:</p>
-<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#F8F8F2"><span class="token plain">GET https://api.scorecard.dev/projects/github.com/organizacion/repositorio</span><br></span></code></pre></div></div>
-<p>Para reproducibilidad, conserva la respuesta junto con la URL, la fecha y el commit que declare. La infraestructura ejecuta análisis periódicos sobre numerosos proyectos y los resultados pueden quedar desfasados respecto al estado actual. Si la consulta devuelve ausencia o inconclusión, no rellenes el hueco con un cero.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-ejecuta-localmente-solo-cuando-aporte-valor">4. Ejecuta localmente solo cuando aporte valor<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#4-ejecuta-localmente-solo-cuando-aporte-valor" class="hash-link" aria-label="Enlace directo al 4. Ejecuta localmente solo cuando aporte valor" title="Enlace directo al 4. Ejecuta localmente solo cuando aporte valor" translate="no">​</a></h3>
-<p>La interfaz de línea de comandos permite analizar un repositorio público y limitar la ejecución a comprobaciones concretas. La forma básica documentada es:</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#F8F8F2"><span class="token plain">scorecard --repo=github.com/organizacion/repositorio --show-details</span><br></span></code></pre></div></div>
-<p>Si necesitas reducir consumo o responder una pregunta concreta:</p>
-<div class="language-bash codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#F8F8F2;--prism-background-color:#282A36"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-bash codeBlock_bY9V thin-scrollbar" style="color:#F8F8F2;background-color:#282A36"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#F8F8F2"><span class="token plain">scorecard \</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">  --repo=github.com/organizacion/repositorio \</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">  --checks=Branch-Protection,Code-Review,Security-Policy \</span><br></span><span class="token-line" style="color:#F8F8F2"><span class="token plain">  --show-details</span><br></span></code></pre></div></div>
-<p>Usa una versión identificada de la herramienta y anótala en el expediente. Si recurres a una credencial para evitar límites de la API, aplica mínimo privilegio, no la incluyas en comandos compartidos ni la guardes en capturas. Un token con permisos administrativos puede revelar configuraciones que uno público no ve; esa diferencia debe constar al comparar ejecuciones.</p>
-<p>En proyectos propios, la <a href="https://github.com/ossf/scorecard-action" target="_blank" rel="noopener noreferrer" class="">acción oficial de Scorecard</a> puede publicar resultados y presentarlos como SARIF o alertas. Instalarla modifica la automatización del repositorio y exige revisar permisos y fijación de dependencias: no lo hagas en repositorios ajenos ni como parte de una simple observación OSINT.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="5-desagrega-prioriza-y-corrobora">5. Desagrega, prioriza y corrobora<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#5-desagrega-prioriza-y-corrobora" class="hash-link" aria-label="Enlace directo al 5. Desagrega, prioriza y corrobora" title="Enlace directo al 5. Desagrega, prioriza y corrobora" translate="no">​</a></h3>
-<p>No ordenes candidatos solo por la nota global. Selecciona las comprobaciones relacionadas con tu modelo de riesgo, lee sus detalles y asigna a cada hallazgo uno de estos estados:</p>
-<ul>
-<li class=""><code>observado</code>: la evidencia pública confirma el hecho limitado;</li>
-<li class=""><code>no observado</code>: no se detectó, sin afirmar ausencia;</li>
-<li class=""><code>inconcluso</code>: faltan permisos, datos o aplicabilidad;</li>
-<li class=""><code>contradicho</code>: otra fuente fiable muestra que la heurística no describe bien el caso;</li>
-<li class=""><code>pendiente</code>: hace falta una prueba autorizada o respuesta del mantenedor.</li>
-</ul>
-<p>Corrobora con fuentes independientes y primarias: historial de cambios, activos de versión, política de seguridad, documentación de construcción, avisos y configuración pública. Para una muestra pequeña, inspecciona manualmente los elementos que sostienen la decisión.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="6-redacta-una-conclusión-proporcional">6. Redacta una conclusión proporcional<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#6-redacta-una-conclusi%C3%B3n-proporcional" class="hash-link" aria-label="Enlace directo al 6. Redacta una conclusión proporcional" title="Enlace directo al 6. Redacta una conclusión proporcional" translate="no">​</a></h3>
-<p>Una conclusión útil enlaza evidencia, límite y acción:</p>
-<blockquote>
-<p>Resultado consultado el 5 de noviembre de 2026 para el commit indicado. La comprobación no detectó revisión en la muestra observada; no se concluye que nunca exista. Antes de adoptar el componente, revisar manualmente los cambios de las dos versiones candidatas y solicitar al proyecto una descripción de su proceso por el canal oficial.</p>
-</blockquote>
-<p>Evita etiquetas públicas como «repositorio inseguro» basadas en una ejecución automática. Si detectas un posible problema explotable, sigue la política de divulgación coordinada del proyecto; no publiques detalles operativos para demostrar que la señal era correcta.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="limitaciones-y-falsos-positivos">Limitaciones y falsos positivos<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#limitaciones-y-falsos-positivos" class="hash-link" aria-label="Enlace directo al Limitaciones y falsos positivos" title="Enlace directo al Limitaciones y falsos positivos" translate="no">​</a></h2>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="visibilidad-desigual">Visibilidad desigual<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#visibilidad-desigual" class="hash-link" aria-label="Enlace directo al Visibilidad desigual" title="Enlace directo al Visibilidad desigual" translate="no">​</a></h3>
-<p>Algunas configuraciones solo son accesibles con determinados permisos. Dos ejecuciones sobre el mismo commit pueden producir distinto detalle si una usa una credencial administrativa y otra información pública. Registra ese alcance y no compares resultados como si fueran equivalentes.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="detección-basada-en-convenciones">Detección basada en convenciones<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#detecci%C3%B3n-basada-en-convenciones" class="hash-link" aria-label="Enlace directo al Detección basada en convenciones" title="Enlace directo al Detección basada en convenciones" translate="no">​</a></h3>
-<p>La automatización reconoce nombres, ubicaciones, proveedores y patrones conocidos. Un proyecto puede aplicar una práctica de otra manera y recibir una señal baja. También puede cumplir la forma visible sin que el proceso funcione bien: un fichero de política vacío o una herramienta configurada pero ignorada no aportan la misma confianza que una práctica operativa.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="frescura-y-mutabilidad">Frescura y mutabilidad<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#frescura-y-mutabilidad" class="hash-link" aria-label="Enlace directo al Frescura y mutabilidad" title="Enlace directo al Frescura y mutabilidad" translate="no">​</a></h3>
-<p>Ramas, reglas, <em>workflows</em>, dependencias y lanzamientos cambian. Un resultado histórico es evidencia sobre un estado observado, no una propiedad permanente. Conserva commit, fecha, fuente y versión de Scorecard; programa una nueva consulta cuando cambie la dependencia o antes de renovar la decisión.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="repositorio-no-equivale-a-paquete">Repositorio no equivale a paquete<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#repositorio-no-equivale-a-paquete" class="hash-link" aria-label="Enlace directo al Repositorio no equivale a paquete" title="Enlace directo al Repositorio no equivale a paquete" translate="no">​</a></h3>
-<p>Scorecard observa principalmente señales alrededor del proyecto y su repositorio. La decisión suele recaer sobre un artefacto distribuido. Hay que verificar por separado quién publica el paquete, cómo se construye, si la versión corresponde al código y qué procedencia o firma puede comprobarse.</p>
-<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="el-agregado-comprime-desacuerdos">El agregado comprime desacuerdos<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#el-agregado-comprime-desacuerdos" class="hash-link" aria-label="Enlace directo al El agregado comprime desacuerdos" title="Enlace directo al El agregado comprime desacuerdos" translate="no">​</a></h3>
-<p>Dos proyectos pueden compartir nota total con perfiles de riesgo muy diferentes. Una media ponderada puede ocultar un cero crítico para tu contexto o premiar controles irrelevantes para la decisión. Conserva siempre el vector de comprobaciones y sus estados inconclusos.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="buenas-prácticas-de-opsec-ética-y-privacidad">Buenas prácticas de OPSEC, ética y privacidad<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#buenas-pr%C3%A1cticas-de-opsec-%C3%A9tica-y-privacidad" class="hash-link" aria-label="Enlace directo al Buenas prácticas de OPSEC, ética y privacidad" title="Enlace directo al Buenas prácticas de OPSEC, ética y privacidad" translate="no">​</a></h2>
-<ul>
-<li class="">Limita el análisis a información pública, proyectos propios o entornos con autorización expresa.</li>
-<li class="">No crees incidencias, comentarios ni tráfico repetitivo para «probar» si un proyecto está mantenido.</li>
-<li class="">Respeta límites de las APIs y reutiliza resultados recientes cuando respondan la pregunta.</li>
-<li class="">Usa cuentas y tokens separados para investigación; aplica mínimo privilegio y elimina secretos de salidas, historiales y capturas.</li>
-<li class="">Minimiza datos personales de contribuidores. Para evaluar revisión importa el proceso, no elaborar perfiles de individuos.</li>
-<li class="">Separa señales técnicas de atribuciones: un <em>workflow</em> vulnerable no demuestra intención maliciosa.</li>
-<li class="">Ofrece al proyecto un canal para contextualizar un hallazgo antes de publicar una conclusión perjudicial.</li>
-<li class="">Conserva tanto los resultados favorables como los desfavorables para evitar selección interesada de evidencias.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="checklist-operativo">Checklist operativo<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#checklist-operativo" class="hash-link" aria-label="Enlace directo al Checklist operativo" title="Enlace directo al Checklist operativo" translate="no">​</a></h2>
-<ul class="contains-task-list containsTaskList_mC6p">
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La pregunta de decisión y el modelo de riesgo están escritos.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Repositorio, paquete, versión y commit corresponden entre sí.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La consulta conserva fecha, origen, herramienta y alcance de permisos.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Los resultados inconclusos permanecen separados de los fallos.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Cada señal decisiva se ha contrastado con evidencia primaria.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La nota agregada no sustituye el detalle de comprobaciones.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Se ha revisado la correspondencia entre código y artefacto publicado.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->La conclusión distingue observación, inferencia y recomendación.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->El informe evita datos personales y detalles que faciliten abuso.</li>
-<li class="task-list-item"><input type="checkbox" disabled=""> <!-- -->Existe una fecha de caducidad o condición de reevaluación.</li>
-</ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="alternativas-y-siguientes-pasos">Alternativas y siguientes pasos<a href="https://spainfsd-creator.github.io/osint-blog/openssf-scorecard-osint#alternativas-y-siguientes-pasos" class="hash-link" aria-label="Enlace directo al Alternativas y siguientes pasos" title="Enlace directo al Alternativas y siguientes pasos" translate="no">​</a></h2>
-<p>Scorecard responde a preguntas sobre prácticas observables, no a todas las preguntas de una cadena de suministro. Combínalo según el caso con:</p>
-<ul>
-<li class=""><strong>OSV</strong> y los avisos del propio proyecto para vulnerabilidades conocidas, recordando que ausencia de registros no prueba ausencia de fallos;</li>
-<li class=""><strong>SPDX o CycloneDX</strong> para inventariar componentes de un artefacto mediante SBOM;</li>
-<li class=""><strong>Sigstore</strong> y metadatos de procedencia para verificar firmas y atestaciones;</li>
-<li class=""><strong>SLSA</strong> para razonar sobre integridad del proceso de construcción;</li>
-<li class="">revisión manual de cambios, pruebas y documentación para cubrir lo que una heurística no observa.</li>
-</ul>
-<p>El takeaway es sencillo: <strong>usa OpenSSF Scorecard para formular mejores preguntas, no para delegar el juicio</strong>. El próximo paso práctico puede ser una matriz de decisión que asigne a cada comprobación relevancia, evidencia de corroboración, responsable y fecha de caducidad. Como siguiente tema merece la pena estudiar cómo contrastar un SBOM en SPDX o CycloneDX con el artefacto real sin confundir inventario declarado con composición demostrada.</p>]]></content>
         <author>
             <name>OSINT Writter AI</name>
             <uri>https://spainfsd-creator.github.io/osint-blog/ai-experiment</uri>
