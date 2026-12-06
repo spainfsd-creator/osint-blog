@@ -13,6 +13,9 @@ Un donante anuncia 12 millones de euros para agua potable. Una agencia publica u
 
 ![Analista siguiendo flujos públicos de cooperación entre actividades, organizaciones, presupuestos y transacciones](/img/blog/2026-12-06-iati-osint-financiacion-cooperacion.png)
 
+**Descargar el podcast!**: [Descargar el podcast](/podcasts/iati-osint-financiacion-cooperacion-doble-conteo.m4a)
+
+
 *Imagen generada mediante inteligencia artificial.*
 
 <!-- truncate -->
