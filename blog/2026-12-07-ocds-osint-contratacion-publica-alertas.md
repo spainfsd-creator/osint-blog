@@ -13,6 +13,9 @@ Un ayuntamiento anuncia una compra de sensores por 480.000 euros. El portal mues
 
 ![Analista reconstruyendo las fases y cambios de una contratación pública mediante datos estructurados](/img/blog/2026-12-07-ocds-osint-contratacion-publica.png)
 
+**Descargar el podcast!**: [Descargar el podcast](/podcasts/ocds-osint-contratacion-publica-alertas.m4a)
+
+
 *Imagen generada mediante inteligencia artificial.*
 
 <!-- truncate -->
