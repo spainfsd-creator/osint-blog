@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkosint_blog=globalThis.webpackChunkosint_blog||[]).push([[67037],{85644(o){o.exports=JSON.parse('{"metadata":{"permalink":"/osint-blog/page/28","page":28,"postsPerPage":10,"totalPages":29,"totalCount":281,"previousPage":"/osint-blog/page/27","nextPage":"/osint-blog/page/29","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
