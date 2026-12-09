@@ -13,6 +13,9 @@ Una fotografía de una obra municipal muestra una marquesina, un carril bici y u
 
 ![Analista comparando imágenes de calle, secuencias, mapa y metadatos para verificar una escena](/img/blog/2026-12-09-panoramax-osint-verificacion-calle.png)
 
+**Descargar el podcast!**: [Descargar el podcast](/podcasts/panoramax-osint-verificacion-calle.m4a)
+
+
 *Imagen generada mediante inteligencia artificial.*
 
 <!-- truncate -->
