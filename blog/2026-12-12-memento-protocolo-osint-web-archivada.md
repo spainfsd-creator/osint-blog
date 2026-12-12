@@ -11,6 +11,9 @@ humanReviewed: false
 
 ![Ilustración editorial de un analista OSINT reconstruyendo la evolución de una web mediante una línea temporal de capturas archivadas](/img/blog/2026-12-12-memento-protocolo-osint-web-archivada.png)
 
+**Descargar el podcast!**: [Descargar el podcast](/podcasts/memento-protocolo-osint-web-archivada.m4a)
+
+
 *Imagen generada mediante inteligencia artificial.*
 
 Una página pública cambia justo después de que un equipo investigador anote una afirmación relevante. El buscador conserva el resultado antiguo, el sitio muestra una versión nueva y varios archivos web ofrecen capturas próximas, pero no idénticas. La pregunta útil ya no es «¿qué dice esta URL?», sino **«qué representación devolvía, según qué archivo y en qué momento de captura?»**. Memento aporta un vocabulario HTTP para formular esa pregunta; no convierte una captura en prueba automática de publicación, autoría o veracidad.
