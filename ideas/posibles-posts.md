@@ -37,6 +37,8 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-13: Historia OSINT: la onda de Tonga que delataron los barómetros (sin ideas pendientes en «Ideas (candidatas)»; historia inédita que alterna con la entrada sobre Memento y contrasta imágenes meteorológicas con registros de presión).
+
 - 2026-12-12: Memento en OSINT: viajar por la web archivada sin confundir captura con prueba (fallback editorial: la sección `Ideas (candidatas)` no contiene ninguna entrada libre real `- [ ]` y todas las historias listadas están marcadas como usadas; tras revisar nombres y frontmatter de las 285 entradas existentes, además de títulos y aperturas de las tres últimas, se publica el protocolo Memento como tema principal inédito y claramente distinto de RFC 3161, Panoramax y CSVW, con foco en negociación temporal, `TimeGate`, `Memento-Datetime`, `TimeMap`, redirecciones, cobertura, recursos compuestos, privacidad y corroboración independiente)
 
 - 2026-12-10: RFC 3161 en OSINT: demostrar que un archivo existía sin inventar quién lo creó (fallback editorial: la sección `Ideas (candidatas)` no contiene ninguna entrada libre real `- [ ]` y todas las historias listadas están marcadas como usadas; tras revisar nombres y frontmatter de las 284 entradas existentes, además de títulos y aperturas de las tres últimas, se publica RFC 3161 como tema principal inédito y claramente distinto de Panoramax, CSVW y OCDS, con foco en solicitudes y respuestas TSP, huellas, nonce, políticas, precisión temporal, cadenas de confianza, preservación, eIDAS, privacidad y corroboración independiente)
