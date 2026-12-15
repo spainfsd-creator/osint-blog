@@ -37,6 +37,8 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-15: Historia OSINT del iceberg A-68A, del rastro en el radar al agua dulce (sin ideas candidatas pendientes; historia inédita que alterna con IIIF y contrasta seguimiento por radar, estimación de fusión por altimetría y observaciones de salinidad).
+
 - 2026-12-14: IIIF en OSINT: cómo citar un detalle de un archivo digitalizado (sin candidatas pendientes; guía inédita sobre manifiestos, lienzos, recortes y corroboración documental que alterna con la historia de Tonga).
 
 - 2026-12-13: Historia OSINT: la onda de Tonga que delataron los barómetros (sin ideas pendientes en «Ideas (candidatas)»; historia inédita que alterna con la entrada sobre Memento y contrasta imágenes meteorológicas con registros de presión).
