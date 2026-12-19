@@ -37,6 +37,8 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-19: OpenSky Network en OSINT: leer trazas aéreas sin confundir cobertura con realidad (fallback editorial: no quedaban ideas sin marcar en `Ideas (candidatas)` ni historias candidatas pendientes; tras revisar los temas recientes y el historial, se desarrolla OpenSky Network, antes mencionado solo como alternativa en un post de febrero, con foco en state vectors, cobertura comunitaria, límites API, atribución prudente, privacidad y licencia).
+
 - 2026-12-18: Dune en OSINT: consultar datos de blockchain sin convertir una gráfica en una conclusión (fallback editorial: no quedaban ideas sin marcar en `Ideas (candidatas)`; Arkham ya estaba tratado en febrero, así que se eligió Dune como herramienta inédita para consultas reproducibles sobre datos públicos, documentando capas, límites de atribución y privacidad).
 
 - 2026-12-15: Historia OSINT del iceberg A-68A, del rastro en el radar al agua dulce (sin ideas candidatas pendientes; historia inédita que alterna con IIIF y contrasta seguimiento por radar, estimación de fusión por altimetría y observaciones de salinidad).
