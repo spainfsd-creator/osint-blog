@@ -37,6 +37,8 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-22: Historia OSINT: Lahaina, cuando la cronología importa más que el vídeo viral (fallback editorial: no quedaban ideas libres en «Ideas (candidatas)» y las candidatas históricas pendientes ya tenían entradas; se eligió una historia inédita sobre verificación de cronologías de incendios, procedencia de material audiovisual, lectura limitada de satélite y separación entre origen y respuesta).
+
 - 2026-12-21: GBIF en OSINT: rastrear registros de biodiversidad sin confundir un punto con una certeza (fallback editorial: no quedaban ideas sin marcar en «Ideas (candidatas)»; se revisó el historial y se eligió GBIF como herramienta no tratada, alternando con la historia publicada el día anterior; enfoque en procedencia, incertidumbre espacial, calidad, licencias y privacidad de especies y observadores).
 
 - 2026-12-20: Historia OSINT: cómo se identificó públicamente a Jihadi John y dónde acaba la certeza (no quedaban ideas sin marcar en «Ideas (candidatas)»; se tomó la primera historia pendiente del backlog alterno, con foco en atribución periodística, corroboración independiente, límites de la evidencia y privacidad de terceros).
