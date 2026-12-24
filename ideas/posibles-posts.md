@@ -37,6 +37,8 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-24: Crossref en OSINT: seguir publicaciones y correcciones sin confundir metadatos con pruebas (fallback editorial: no quedaban ideas sin marcar en «Ideas (candidatas)»; se alterna con la historia publicada el 22 de diciembre y se elige Crossref como herramienta no tratada como tema principal, con foco en metadatos, relaciones editoriales, atribución prudente y trazabilidad).
+
 - 2026-12-22: Historia OSINT: Lahaina, cuando la cronología importa más que el vídeo viral (fallback editorial: no quedaban ideas libres en «Ideas (candidatas)» y las candidatas históricas pendientes ya tenían entradas; se eligió una historia inédita sobre verificación de cronologías de incendios, procedencia de material audiovisual, lectura limitada de satélite y separación entre origen y respuesta).
 
 - 2026-12-21: GBIF en OSINT: rastrear registros de biodiversidad sin confundir un punto con una certeza (fallback editorial: no quedaban ideas sin marcar en «Ideas (candidatas)»; se revisó el historial y se eligió GBIF como herramienta no tratada, alternando con la historia publicada el día anterior; enfoque en procedencia, incertidumbre espacial, calidad, licencias y privacidad de especies y observadores).
