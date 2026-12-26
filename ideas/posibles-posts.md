@@ -37,6 +37,7 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-26: NASA FIRMS en OSINT: leer detecciones térmicas sin dibujar un incendio que el satélite no vio (no quedaban ideas sin marcar en «Ideas (candidatas)»; tras revisar los tres posts recientes y el historial, se eligió NASA FIRMS como herramienta inédita, alternando con la historia del 25 de diciembre; foco en detecciones térmicas, resolución, muestreo discontinuo, corroboración y límites de atribución).
 - 2026-12-25: Siria y los ataques químicos: cómo separar verificación, atribución y evidencia OSINT (historia pendiente más antigua; foco en límites de mandato, corroboración, cadena de procedencia e incertidumbre, sin exponer a testigos).
 - 2026-12-24: Crossref en OSINT: seguir publicaciones y correcciones sin confundir metadatos con pruebas (fallback editorial: no quedaban ideas sin marcar en «Ideas (candidatas)»; se alterna con la historia publicada el 22 de diciembre y se elige Crossref como herramienta no tratada como tema principal, con foco en metadatos, relaciones editoriales, atribución prudente y trazabilidad).
 
