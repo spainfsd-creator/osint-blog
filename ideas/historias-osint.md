@@ -45,7 +45,7 @@ Cada historia debe cerrar con un "puente" a una herramienta o tecnica (para que 
   - Puente: analisis de voz/contexto, hemeroteca, OSINT responsable.
 - Siria (2013-2020, ataques quimicos): como se verifican videos/municiones y que significa una atribucion formal.
   - Puente: InVID/ExifTool, analisis de sombras, satelite, verificadores.
-- Khashoggi (2018-2021): atribucion publica y consolidacion via informes ONU/EE.UU.
+- [x] Khashoggi (2018-2021): atribucion publica y consolidacion via informes ONU/EE.UU. (publicado el 2026-12-27 como «Khashoggi: reconstruir una cronología pública sin confundir indicios y atribución»).
   - Puente: reconstruccion de itinerarios, verificacion de identidades, fuentes autoridad.
 - Rohingya (2017): satelite "antes/despues" para demostrar destruccion masiva cuando el acceso es limitado.
   - Puente: satelite, mapas, patrones, explicaciones visuales.
