@@ -37,6 +37,7 @@ Nota: estas ideas no sustituyen a las herramientas; se deben alternar (1 herrami
 
 ## Publicados
 
+- 2026-12-28: Copernicus EMS en OSINT: leer mapas de emergencia sin confundir delimitación y realidad completa (no quedaban ideas sin marcar en «Ideas (candidatas)»; se revisó el backlog y el histórico y se eligió una herramienta cartográfica inédita, alternando con la historia publicada el 27 de diciembre; foco en productos Rapid Mapping, AOI, temporalidad, incertidumbre cartográfica, corroboración y privacidad).
 - 2026-12-27: Khashoggi: reconstruir una cronología pública sin confundir indicios y atribución (sin ideas libres en «Ideas (candidatas)»; se eligió la siguiente historia pendiente del backlog alterno, con foco en cronología, procedencia de afirmaciones y diferencia entre investigación de derechos humanos, evaluación de inteligencia y sentencia).
 - 2026-12-26: NASA FIRMS en OSINT: leer detecciones térmicas sin dibujar un incendio que el satélite no vio (no quedaban ideas sin marcar en «Ideas (candidatas)»; tras revisar los tres posts recientes y el historial, se eligió NASA FIRMS como herramienta inédita, alternando con la historia del 25 de diciembre; foco en detecciones térmicas, resolución, muestreo discontinuo, corroboración y límites de atribución).
 - 2026-12-25: Siria y los ataques químicos: cómo separar verificación, atribución y evidencia OSINT (historia pendiente más antigua; foco en límites de mandato, corroboración, cadena de procedencia e incertidumbre, sin exponer a testigos).
